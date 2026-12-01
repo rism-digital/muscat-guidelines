@@ -1,6 +1,6 @@
 ### Contributing project (910)   
 
-The field **Contributing project** is used to show that a specific project substantially contributed to cataloging the source. This increases the visibility of cataloging projects and allows funding bodies to be named. This field can only be added in consultation with the Editorial Center.
+The field **Contributing project** is used to show that a specific project substantially contributed to cataloging the source. This increases the visibility of cataloging projects and allows funding bodies to be named. This field can only be added in consultation with the Editorial Network.
 
 
 #### Institution (910 $a)  
