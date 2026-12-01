@@ -1,7 +1,7 @@
 ### Language code (041)
 
 The field **Language code** is for the language used in the source. Explanatory notes can be given in the field **Language note (546)**. Contact the RISM
-Editorial Center if you need a language that is not on the list. Languages are listed in accordance with the [MARC Code List for Languages](https://www.loc.gov/marc/languages/language_code.html).  
+Editorial Network if you need a language that is not on the list. Languages are listed in accordance with the [MARC Code List for Languages](https://www.loc.gov/marc/languages/language_code.html).  
 
 #### Language of text (041 $a)
 
