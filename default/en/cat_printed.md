@@ -60,7 +60,7 @@ Example 2: You are looking at RISM ID number 990044663: Mozart, Quartets, Bonn, 
 Example 3: You are looking at RISM 990024126: Gyrowetz, Symphonies, op. 9. The RISM record represents a set of multiple symphonies. Each symphony is available as a separate publication with separate plate numbers, issued as _livres_ 1, 2, and 3.
 
 1. Option 1, the quick solution: If your library only has one of the items in the set, **add your holdings** and in the field "Material held" note which symphony (livre) you have.
-2. Option 2, a better solution, but takes more time: **Notify the Editorial Center** about this record and we will split the record into 3, one record for each symphony. Then, add your holdings to the record for the symphony you have.
+2. Option 2, a better solution, but takes more time: **Notify the Editorial Network** about this record and we will split the record into 3, one record for each symphony. Then, add your holdings to the record for the symphony you have.
 
 ### Standardized titles for printed music
 
@@ -115,7 +115,7 @@ If your institution owns multiple copies (exemplars) of the same printed edition
 
 ### Microfilm copies  
 
-If an institution owns a microfilm of a printed edition held by another library, the microfilm is not added as a separate copy. Instead, it is described along with the holdings information of the original copy on which the microfilm is based. Notify the Editorial Center if you wish to mention your microfilm copy but cannot edit the holdings record. Links to a description of the microfilm in your institution's local catalog may be added if available. If the microfilm is available digitally, it can be added as a link to an external resource (field 856).  
+If an institution owns a microfilm of a printed edition held by another library, the microfilm is not added as a separate copy. Instead, it is described along with the holdings information of the original copy on which the microfilm is based. Notify the Editorial Network if you wish to mention your microfilm copy but cannot edit the holdings record. Links to a description of the microfilm in your institution's local catalog may be added if available. If the microfilm is available digitally, it can be added as a link to an external resource (field 856).  
 
 If your institution owns a microfilm of a printed edition that is otherwise no longer extant in its original physical form, catalog it as a printed edition and list your institution as the holding institution. Indicate in the holdings information that your copy is a microfilm.    
 
@@ -174,8 +174,8 @@ Duplicate records are not allowed and must be merged when identified. When mergi
 
 ##### Procedure  
 
-Record splits and mergers can only be carried out by the Editorial Center and are done on an ad-hoc basis. If you notice a case when records should be split or merged, contact the Editorial Center.
+Record splits and mergers can only be carried out by the Editorial Network and are done on an ad-hoc basis. If you notice a case when records should be split or merged, contact the Editorial Network.
 
 #### Printed editions from Series B  
 
-The Editorial Center carried out automated imports for the entries in A/I and B/I. While further automated imports are not planned for other volumes in series B, it is welcome and desirable for RISM contributors to add editions found in B volumes by hand. When so doing, fill in the field **RISM series (510)** to indicate what series the edition is in. Notify the Editorial Center of such additions so that we can add other holding libraries in accordance with the descriptions in the B volumes.     
+The Editorial Network carried out automated imports for the entries in A/I and B/I. While further automated imports are not planned for other volumes in series B, it is welcome and desirable for RISM contributors to add editions found in B volumes by hand. When so doing, fill in the field **RISM series (510)** to indicate what series the edition is in. Notify the Editorial Network of such additions so that we can add other holding libraries in accordance with the descriptions in the B volumes.     
