@@ -66,7 +66,7 @@ Fields that contain a key are linked to an authority file or index. Begin typing
 
 #### Adding new names, titles, subject headings, etc.  
 
-If you do not find what you need in the authority files, a new term can be added. Simply enter the name or term you need. Once you click to a different field, an orange border appears around the field and you will see a checkbox that reads "Confirm the insertion of a new value." Click this box to confirm. After you save the record, the new term will appear in the authority file. For personal names, a field called **Life dates** will appear. Fill this out if you can because it helps the Editorial Center complete the new authority record. See also **General cataloging guidelines** under **Personal names.**  
+If you do not find what you need in the authority files, a new term can be added. Simply enter the name or term you need. Once you click to a different field, an orange border appears around the field and you will see a checkbox that reads "Confirm the insertion of a new value." Click this box to confirm. After you save the record, the new term will appear in the authority file. For personal names, a field called **Life dates** will appear. Fill this out if you can because it helps the Editorial Network complete the new authority record. See also **General cataloging guidelines** under **Personal names.**  
 
 New secondary literature must be entered directly in the **Secondary literature** database.  
 
@@ -88,7 +88,7 @@ This section describes actions you can take when viewing the full record.
 
 ### Merging records  
 
-Duplicate authority records can be merged by the Editorial Center. During the process of merging, any sources that are linked to the deprecated authority record are automatically transferred to the target record.
+Duplicate authority records can be merged by the Editorial Network. During the process of merging, any sources that are linked to the deprecated authority record are automatically transferred to the target record.
 
 1. Pick out two records that you want to merge. One is the target, which will be kept. The other is deprecated and will be deleted.
 
