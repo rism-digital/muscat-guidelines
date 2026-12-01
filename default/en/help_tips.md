@@ -47,12 +47,12 @@ When viewing one of your own folders, click the **Validate items** link. You wil
 
 #### 7. How can I include more complex music incipits with my records?
 
-If you create a music incipit with an external program (such as a full score in Sibelius) and convert it to MEI, the MEI file can be uploaded to Muscat. Currently, only the Editorial Center can do this; contact us for assistance.
+If you create a music incipit with an external program (such as a full score in Sibelius) and convert it to MEI, the MEI file can be uploaded to Muscat. Currently, only the Editorial Network can do this; contact us for assistance.
 This will be displayed as an image in the online catalog. A separate Plaine & Easie incipit must be made in order for the incipit to be searchable.
 
 #### 8. How can I delete a record?
 
-Only the Editorial Center can delete a record. Notify the RISM Editorial Center if you need to delete a record, including holdings information.
+Only RISM staff can delete a record. Notify the RISM Editorial Network if you need to delete a record, including holdings information.
 
 #### 9. What if my record is in the wrong template?
 
