@@ -6,7 +6,7 @@ A new record can be created in Muscat by either selecting the appropritate templ
 
 Muscat offers templates for different sources. A template offers only those fields that are needed for the source in hand.
 
-If you see that a record is in the wrong template, notify the Editorial Center to have the template changed.
+If you see that a record is in the wrong template, notify the Editorial Network to have the template changed.
 
 ### Available templates
 
