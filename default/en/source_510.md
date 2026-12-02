@@ -19,7 +19,7 @@ Select the RISM series that contains the description of the source. The followin
 - B/VII   
 - B/VIII  
 
-Contact the Editorial Center if you wish to add sources from a series not on the list.  
+Contact the Editorial Network if you wish to add sources from a series not on the list.  
 
 #### Number/page (510 $c)  
 

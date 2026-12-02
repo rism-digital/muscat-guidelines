@@ -5,7 +5,7 @@ and for the description of the page format.
 
 #### Printing technique (340 $d)
 
-Indicate the technique used in the production of the source here. If you need any term not on the list, contact the Editorial Center.
+Indicate the technique used in the production of the source here. If you need any term not on the list, contact the Editorial Network.
 
 - **Autography**: Transfer printing (not to be confused with autograph manuscripts).
 - **Computer printout**

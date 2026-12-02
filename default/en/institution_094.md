@@ -1,6 +1,6 @@
 ### Siglum (094)
 
-The field **Siglum** is for the unique, unalterable RISM library siglum. Sigla are assigned by the RISM Editorial Center in
+The field **Siglum** is for the unique, unalterable RISM library siglum. Sigla are assigned by the RISM Editorial Network in
 consultation with the RISM national working groups.  
 
 RISM has been using library sigla since its foundation in 1952 in all of its publications and catalogs. They are also
@@ -15,7 +15,7 @@ Enter the RISM siglum. Sigla are made up of three elements: a country abbreviati
 abbreviation. The abbreviations for the
 country and city are always capitalized and the abbreviation for the institution is always lowercase. The country code
 is separated from the other details by a hyphen. The code for the country is taken from the list of international vehicle registration
-codes maintained by the United Nations. City and institution codes are assigned by the RISM Editorial Center.
+codes maintained by the United Nations. City and institution codes are assigned by the RISM Editorial Network.
 
 If an institution has changed its name it keeps the same siglum.
 
@@ -37,7 +37,7 @@ In the case of private collections, the last name of the owner is added to the c
 #### Former siglum (094 $z)
 
 Enter the former RISM siglum.  Occasionally, due to geopolitical events or the need for clarification, an institution will be assigned a new siglum. To facilitate cross-references
-with the former siglum, the old sigla are added to this field. Sigla are only reassigned by the RISM Editorial Center.
+with the former siglum, the old sigla are added to this field. Sigla are only reassigned by the RISM Editorial Network.
 
 ##### Examples
 

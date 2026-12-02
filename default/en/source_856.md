@@ -96,7 +96,7 @@ being included, such as in a **General note (500)**.
   number of sources grows in Muscat daily.
 - **References to relevant sources in other libraries but not in RISM**  
   If you want to link to a source not yet in RISM, consider whether it is possible for your working group to first enter
-  the digitized libretto, manuscript, or treatise, or add holdings to a particular print. The Editorial Center is happy
+  the digitized libretto, manuscript, or treatise, or add holdings to a particular print. The Editorial Network is happy
   to help you if you think a source should be in RISM. However, it is understandable if you are unable to create a new
   record for a source first.
 - **Other relevant sources**  
